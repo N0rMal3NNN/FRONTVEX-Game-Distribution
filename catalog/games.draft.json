@@ -161,6 +161,72 @@
       "requirements": null,
       "media": null,
       "notes": "Version is the one linked by official standalone ZIP download page; actual package availability, bytes, checksum and launch path not independently tested."
+    },
+    {
+      "id": "warfork",
+      "name": "Warfork",
+      "developer": "Team Forbidden",
+      "publisher": "Team Forbidden",
+      "description": "Fast-paced competitive arena FPS focused on movement, aiming and online PvP.",
+      "version": null,
+      "price": "free",
+      "genres": [
+        "FPS",
+        "Arena Shooter"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://warfork.com/",
+      "sourcePage": "https://store.steampowered.com/app/671610/Warfork/",
+      "sourceCodeUrl": "https://github.com/TeamForbiddenLLC/warfork-qfusion",
+      "package": {
+        "platform": "windows",
+        "architecture": "x64",
+        "format": null,
+        "downloadUrl": null,
+        "sizeBytes": null,
+        "sha256": null,
+        "launchPathVerified": false,
+        "standaloneStatus": "awaiting-developer-confirmation"
+      },
+      "license": {
+        "code": "GPL-2.0-or-later (engine; version-specific review pending)",
+        "assets": "Unverified",
+        "commercialStorefront": "pending",
+        "branding": "pending",
+        "futureFrontvexHosting": "optional; permission scope pending"
+      },
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "date": "2026-12-16",
+        "contact": "mail@warfork.com",
+        "contactSource": "https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=671610",
+        "evidence": "Owner requested tracking as awaiting response; delivery not independently verified."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "requirements": {
+        "source": "https://store.steampowered.com/app/671610/Warfork/",
+        "scope": "Steam-listed requirements; standalone build not verified",
+        "minimum": {
+          "cpu": "Single-core Intel/AMD 2.4+ GHz",
+          "ramMiB": 1024,
+          "gpu": "GeForce 8300+ / Radeon HD 2400+; OpenGL 3.0 / GLSL 1.3",
+          "storageMB": 600,
+          "network": "Broadband"
+        },
+        "recommended": {
+          "cpu": "Dual-core Intel/AMD 2.4+ GHz",
+          "ramMiB": 2048,
+          "gpu": "GeForce 9800+ / Radeon HD 3800+; OpenGL 3.0 / GLSL 1.3",
+          "storageMB": 600,
+          "network": "Broadband"
+        }
+      },
+      "media": null,
+      "notes": "Do not use Steam depot files as standalone packages without authorization. Await official standalone version-pinned URL and rights confirmation; verify package and media, hashes, installation, update and launch before approval."
     }
   ]
 }
