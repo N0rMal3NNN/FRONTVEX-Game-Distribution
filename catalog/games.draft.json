@@ -227,6 +227,75 @@
       },
       "media": null,
       "notes": "Do not use Steam depot files as standalone packages without authorization. Await official standalone version-pinned URL and rights confirmation; verify package and media, hashes, installation, update and launch before approval."
+    },
+    {
+      "id": "0ad",
+      "name": "0 A.D.",
+      "developer": "Wildfire Games",
+      "description": "Historical real-time strategy game featuring ancient civilizations, economic development, city building and battles.",
+      "version": "0.28.0",
+      "releaseName": "Boiorix",
+      "releaseDate": "2026-02-18",
+      "price": "free",
+      "genres": [
+        "Real-Time Strategy",
+        "City Building"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://play0ad.com/",
+      "sourcePage": "https://play0ad.com/download/win/",
+      "sourceCodeUrl": "https://play0ad.com/download/source/",
+      "releasePage": "https://play0ad.com/new-release-0-a-d-release-28-boiorix/",
+      "package": {
+        "platform": "windows",
+        "architecture": "x64",
+        "format": "exe-installer",
+        "downloadUrl": "https://releases.wildfiregames.com/0ad-0.28.0-win64.exe",
+        "sizePublished": "1541.83 MB",
+        "sha256": null,
+        "publisherChecksumAndSignatureIndex": "https://releases.wildfiregames.com/",
+        "launchPathVerified": false,
+        "installerArgumentsVerified": false
+      },
+      "license": {
+        "code": "GPL-2.0 (per release announcement; exact package review pending)",
+        "artwork": "CC-BY-SA-3.0",
+        "detailsUrl": "https://play0ad.com/new-release-0-a-d-release-28-boiorix/",
+        "branding": "Official press-kit logos and screenshots CC BY-SA 3.0; credit Wildfire Games, use logos to identify the game/project or link to their websites. Verify rights for any other media.",
+        "futureFrontvexHosting": "optional; comply with applicable licenses; clarification requested in prepared inquiry"
+      },
+      "media": {
+        "pressKitUrl": "https://play0ad.com/press/",
+        "license": "CC-BY-SA-3.0 for press-kit logos and screenshots",
+        "attribution": "Wildfire Games",
+        "filesVerified": false
+      },
+      "requirements": {
+        "source": "https://play0ad.com/download/",
+        "minimum": {
+          "supportedWindows": [
+            "10",
+            "11"
+          ],
+          "cpu": "3 GHz Intel or x86 compatible",
+          "ramGiB": 2,
+          "gpu": "Hardware-accelerated OpenGL 2.1, 128 MB graphics memory",
+          "screenResolution": "1024x768",
+          "storageGB": 4
+        }
+      },
+      "outreach": {
+        "status": "draft-prepared-not-confirmed-sent",
+        "contact": "webmaster@wildfiregames.com",
+        "contactSource": "https://play0ad.com/about/contact-us/",
+        "date": "2026-12-16"
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Publisher prefers torrents for bandwidth savings; clarify automated HTTPS downloads. Official release index lists SHA-256 and minisign signatures; digest and signature not retrieved or independently verified. Original EXE installer, not portable ZIP; validate signature, safe installation flow and launch path before approval."
     }
   ]
 }
