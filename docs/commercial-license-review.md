@@ -1,0 +1,24 @@
+# Commercial licensing and developer permissions
+
+Owner direction (2026-12-16): resolve legal and permission questions during game onboarding, not just before Public Beta.
+
+All entries are unpublished until their applicable legal, security and installation checks pass. A public open-source license can grant permission without a separate agreement; written confirmation is required where the terms are restrictive or unclear. Silence is not consent.
+
+| Game | Review | Outreach | Evidence |
+| --- | --- | --- | --- |
+| SuperTuxKart | Code GPL; exact package assets and promotional rights pending | Not sent; https://www.supertuxkart.net/Communication | https://www.supertuxkart.net/Licensing |
+| OpenTTD | Commercial use allowed for covered software/base sets; storefront media and source terms pending | Not sent; corporate@openttd.org | https://www.openttd.org/content-creators ; https://www.openttd.org/contact |
+| Xonotic | GPLv3+; storefront presentation and exact package review pending | Not sent; use official project channels | https://xonotic.org/ ; https://github.com/xonotic/xonotic |
+| Red Eclipse | Code license permits commercial use; trademark, asset terms and storefront scope pending | Not sent; use official project channels | https://redeclipse.net/license ; https://redeclipse.net/docs/Trademark-Policy |
+| AssaultCube | Commercial restriction; excluded from draft game catalog pending explicit applicable rights | Not sent; official forum | https://assault.cubers.net/docs/license.html ; https://assault.cubers.net/ |
+
+## Onboarding gate
+- Verify version-specific code and bundled asset licenses, commercial use, hosting model and automated download terms.
+- Verify name/logo/cover/screenshots/trailer rights individually; no implied endorsement.
+- Obtain written clarification for restrictions or uncertainty, including rights-holder authority.
+- Record source URLs, review date, permitted scope, restrictions, attribution and source obligations.
+- Verify download URL, package size, version, requirements, cryptographic digest, safe extraction, malware review, installation and launch.
+- Require owner approval and signed manifest before publication. Re-review changes.
+- Keep private correspondence, credentials and private contact details outside this public repository.
+
+No messages have been sent and no game has been cleared by this record.
