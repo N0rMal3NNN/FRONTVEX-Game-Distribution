@@ -79,7 +79,12 @@
         "gpu": "Hardware-accelerated OpenGL 2.1"
       },
       "media": null,
-      "notes": "Official download page links to version-pinned archive and SHA-512; archive bytes not independently verified. Versions older than 0.8.6 have a published security warning. Contact project about storefront presentation before public activation."
+      "notes": "Official download page links to version-pinned archive and SHA-512; archive bytes not independently verified. Versions older than 0.8.6 have a published security warning. Contact project about storefront presentation before public activation.",
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "date": "2026-12-16",
+        "evidence": "Owner-provided email client screenshot shows outgoing inquiry; delivery and response not independently verified."
+      }
     },
     {
       "id": "red-eclipse",
@@ -115,7 +120,12 @@
       },
       "requirements": null,
       "media": null,
-      "notes": "Version is the one linked by official standalone ZIP download page; actual package availability, bytes, checksum and launch path not independently tested."
+      "notes": "Version is the one linked by official standalone ZIP download page; actual package availability, bytes, checksum and launch path not independently tested.",
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "date": "2026-12-16",
+        "evidence": "Owner-provided email client screenshot shows outgoing inquiry; delivery and response not independently verified."
+      }
     },
     {
       "id": "warfork",
@@ -155,7 +165,7 @@
         "date": "2026-12-16",
         "contact": "mail@warfork.com",
         "contactSource": "https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=671610",
-        "evidence": "Owner requested tracking as awaiting response; delivery not independently verified."
+        "evidence": "Owner-provided email client screenshot shows outgoing inquiry; delivery and response not independently verified."
       },
       "security": {
         "status": "pending",
@@ -240,10 +250,11 @@
         }
       },
       "outreach": {
-        "status": "draft-prepared-not-confirmed-sent",
+        "status": "awaiting-developer-response",
         "contact": "webmaster@wildfiregames.com",
         "contactSource": "https://play0ad.com/about/contact-us/",
-        "date": "2026-12-16"
+        "date": "2026-12-16",
+        "evidence": "Owner-provided email client screenshot shows outgoing inquiry; delivery and response not independently verified."
       },
       "security": {
         "status": "pending",
