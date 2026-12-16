@@ -13,6 +13,7 @@ All entries are unpublished until their applicable legal, security and installat
 | AssaultCube | Commercial restriction; excluded from draft game catalog pending explicit applicable rights | Not sent; official forum | https://assault.cubers.net/docs/license.html ; https://assault.cubers.net/ |
 
 | Warfork | Engine GPL; full game assets, commercial storefront, branding and standalone distribution pending | Awaiting developer response as requested by owner 2026-12-16; delivery not independently verified | https://store.steampowered.com/app/671610/Warfork/ ; https://github.com/TeamForbiddenLLC/warfork-qfusion ; https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=671610 |
+| 0 A.D. | Code GPL v2 and artwork CC BY-SA 3.0 per release announcement; official press-kit logos/screenshots CC BY-SA 3.0 with credit and logo-use guidance; automated download terms and exact package review pending | Inquiry prepared 2026-12-16; not confirmed sent | https://play0ad.com/new-release-0-a-d-release-28-boiorix/ ; https://play0ad.com/press/ ; https://play0ad.com/about/contact-us/ ; https://releases.wildfiregames.com/ |
 
 ## Onboarding gate
 - Verify version-specific code and bundled asset licenses, commercial use, hosting model and automated download terms.
