@@ -81,6 +81,86 @@
       },
       "media": null,
       "notes": "Requires a separate base graphics set, obtainable at first launch. Do not distribute proprietary Transport Tycoon Deluxe assets. Direct package download and installation not yet tested."
+    },
+    {
+      "id": "xonotic",
+      "name": "Xonotic",
+      "version": "0.8.6",
+      "price": "free",
+      "genres": [
+        "FPS",
+        "Arena Shooter"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://xonotic.org/",
+      "sourcePage": "https://xonotic.org/download/",
+      "package": {
+        "platform": "windows",
+        "architecture": "multi",
+        "format": "zip",
+        "downloadUrl": "https://dl.xonotic.org/xonotic-0.8.6.zip",
+        "sizeMiBApprox": 1182,
+        "sha256": null,
+        "publisherSha512": "cb39879e96f19abb2877588c2d50c5d3e64dd68153bec3dd1bebedf4d765e506afa419c28381d7005aed664cb1a042571c132b5b319e4308cab67745d996c2a6",
+        "publisherChecksumUrl": "https://dl.xonotic.org/xonotic-0.8.6.sha512",
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL-3.0-or-later",
+        "detailsUrl": "https://github.com/xonotic/xonotic/blob/master/COPYING",
+        "assets": "Review per-file terms before redistribution or promotional reuse.",
+        "branding": "Do not imply official affiliation; contact project before creating official-looking listings."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "requirements": {
+        "supportedWindows": [
+          "7 or newer"
+        ],
+        "ramGiB": 4,
+        "gpu": "Hardware-accelerated OpenGL 2.1"
+      },
+      "media": null,
+      "notes": "Official download page links to version-pinned archive and SHA-512; archive bytes not independently verified. Versions older than 0.8.6 have a published security warning. Contact project about storefront presentation before public activation."
+    },
+    {
+      "id": "red-eclipse",
+      "name": "Red Eclipse",
+      "version": "2.0.0",
+      "price": "free",
+      "genres": [
+        "FPS",
+        "Arena Shooter"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://redeclipse.net/",
+      "sourcePage": "https://redeclipse.net/download/zip",
+      "package": {
+        "platform": "windows",
+        "architecture": null,
+        "format": "zip",
+        "downloadUrl": "https://github.com/redeclipse/base/releases/download/v2.0.0/redeclipse_2.0.0_win.zip",
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "Zlib",
+        "detailsUrl": "https://redeclipse.net/docs/License",
+        "assets": "Individual terms, generally CC BY-SA 4.0 or later; review before reuse.",
+        "trademarkPolicyUrl": "https://redeclipse.net/docs/Trademark-Policy",
+        "branding": "Refer to unmodified software accurately; no implied endorsement or promotion of third-party services over Red Eclipse's services. Confirm storefront and promotional use with project before public activation."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "requirements": null,
+      "media": null,
+      "notes": "Version is the one linked by official standalone ZIP download page; actual package availability, bytes, checksum and launch path not independently tested."
     }
   ]
 }
