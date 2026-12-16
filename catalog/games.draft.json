@@ -38,51 +38,6 @@
       "notes": "Verify exact download URL, published hash, extracted layout, requirements and media permissions before approval."
     },
     {
-      "id": "openttd",
-      "name": "OpenTTD",
-      "version": "15.3",
-      "price": "free",
-      "genres": [
-        "Strategy",
-        "Simulation"
-      ],
-      "hosting": "developer-hosted",
-      "officialWebsite": "https://www.openttd.org/",
-      "sourcePage": "https://www.openttd.org/downloads/openttd-releases/latest",
-      "package": {
-        "platform": "windows",
-        "architecture": "x64",
-        "format": "zip",
-        "downloadUrl": "https://cdn.openttd.org/openttd-releases/15.3/openttd-15.3-windows-win64.zip",
-        "sizeMiBApprox": 10.7,
-        "sha256": "61c0a6a43d81008c7ff4330fb56351bbf66a980cdad041f1d0e08b51f2eeb34c",
-        "hashProvenance": "Official download page; not independently computed",
-        "launchHint": "openttd.exe",
-        "launchPathVerified": false
-      },
-      "license": {
-        "code": "GPL-2.0",
-        "thirdParty": "Separate licenses apply"
-      },
-      "security": {
-        "status": "pending",
-        "serverMalwareScan": "not-run",
-        "localScanRequired": true
-      },
-      "requirements": {
-        "supportedWindows": [
-          "8",
-          "10",
-          "11"
-        ],
-        "cpu": null,
-        "ram": null,
-        "gpu": null
-      },
-      "media": null,
-      "notes": "Requires a separate base graphics set, obtainable at first launch. Do not distribute proprietary Transport Tycoon Deluxe assets. Direct package download and installation not yet tested."
-    },
-    {
       "id": "xonotic",
       "name": "Xonotic",
       "version": "0.8.6",
