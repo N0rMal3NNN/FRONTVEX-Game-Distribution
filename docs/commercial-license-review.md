@@ -12,6 +12,8 @@ All entries are unpublished until their applicable legal, security and installat
 | Red Eclipse | Code license permits commercial use; trademark, asset terms and storefront scope pending | Awaiting developer response; owner confirmed inquiry sent 2026-12-16 | https://redeclipse.net/license ; https://redeclipse.net/docs/Trademark-Policy |
 | AssaultCube | Commercial restriction; excluded from draft game catalog pending explicit applicable rights | Not sent; official forum | https://assault.cubers.net/docs/license.html ; https://assault.cubers.net/ |
 
+| Warfork | Engine GPL; full game assets, commercial storefront, branding and standalone distribution pending | Awaiting developer response as requested by owner 2026-12-16; delivery not independently verified | https://store.steampowered.com/app/671610/Warfork/ ; https://github.com/TeamForbiddenLLC/warfork-qfusion ; https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=671610 |
+
 ## Onboarding gate
 - Verify version-specific code and bundled asset licenses, commercial use, hosting model and automated download terms.
 - Verify name/logo/cover/screenshots/trailer rights individually; no implied endorsement.
