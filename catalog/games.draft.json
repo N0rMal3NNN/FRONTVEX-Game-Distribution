@@ -522,6 +522,120 @@
         "localScanRequired": true
       },
       "notes": "No paid FRONTVEX game server planned. Not approved for publication; verify exact package, all rights, provenance, digest, malware and installation."
+    },
+    {
+      "id": "battle-tanks",
+      "name": "Battle Tanks",
+      "developer": "Netive / Battle Tanks contributors",
+      "version": "0.9.8083",
+      "price": "free",
+      "genres": [
+        "Tank Combat",
+        "Arcade"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://sourceforge.net/projects/btanks/",
+      "sourcePage": "https://sourceforge.net/projects/btanks/files/",
+      "package": {
+        "platform": "windows",
+        "format": "msi",
+        "downloadUrl": null,
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL with exception; verify exact release terms",
+        "artwork": "Base game and separate commercial add-on rights require exact package review",
+        "branding": "pending clarification"
+      },
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "date": "2026-12-17",
+        "evidence": "Owner acknowledged email draft and asked for next; sending inferred, delivery not independently verified. Historical contact address may no longer be active."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Windows 11 compatibility, exact package provenance, rights and security pending. No paid game server planned; not approved for publication."
+    },
+    {
+      "id": "bzflag",
+      "name": "BZFlag",
+      "developer": "BZFlag Project",
+      "version": "2.4.32",
+      "price": "free",
+      "genres": [
+        "Tank Combat",
+        "Multiplayer"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://www.bzflag.org/",
+      "sourcePage": "https://www.bzflag.org/",
+      "sourceCodeUrl": "https://github.com/BZFlag-Dev/bzflag",
+      "package": {
+        "platform": "windows",
+        "downloadUrl": null,
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "LGPL-2.1 / MPL-2.0; verify exact version notices and corresponding source obligations",
+        "artwork": "Verify exact bundled assets",
+        "branding": "Verify logo and promotional rights; no implied endorsement"
+      },
+      "outreach": {
+        "status": "not-required-for-license-covered-materials",
+        "notes": "Separate permission if rights or service terms exceed existing licenses."
+      },
+      "multiplayer": {
+        "status": "existing public servers",
+        "frontvexServerRequired": false
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Owner selected title for draft intake. Exact Windows package, provenance, checksum, licenses, automated download terms and installation pending. Not approved for publication."
+    },
+    {
+      "id": "megaglest",
+      "name": "MegaGlest",
+      "developer": "MegaGlest Team",
+      "version": "3.13.0",
+      "price": "free",
+      "genres": [
+        "Real-Time Strategy"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://megaglest.org/",
+      "sourcePage": "https://megaglest.org/download",
+      "sourceCodeUrl": "https://github.com/MegaGlest/megaglest-source",
+      "package": {
+        "platform": "windows",
+        "downloadUrl": null,
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL-3.0-or-later",
+        "artwork": "CC BY-SA per project policy; exact release and exceptions pending",
+        "detailsUrl": "https://megaglest.org/license",
+        "branding": "Verify promotional rights; no implied endorsement",
+        "sourceObligations": "Preserve attribution, notices and corresponding source obligations."
+      },
+      "outreach": {
+        "status": "not-required-for-license-covered-materials",
+        "notes": "Clarify any additional rights if necessary."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Single-player supported; no FRONTVEX paid game server required. Owner selected draft intake. Exact Windows artifact, provenance, digest, licenses, automated download terms and installation pending. Not approved for publication."
     }
   ]
 }
