@@ -262,6 +262,63 @@
         "localScanRequired": true
       },
       "notes": "Publisher prefers torrents for bandwidth savings; clarify automated HTTPS downloads. Official release index lists SHA-256 and minisign signatures; digest and signature not retrieved or independently verified. Original EXE installer, not portable ZIP; validate signature, safe installation flow and launch path before approval."
+    },
+    {
+      "id": "forgefall",
+      "name": "FORGEFALL",
+      "developer": "Vathertyforge",
+      "description": "Voxel tactical FPS with LAN multiplayer and AI-assisted game features.",
+      "version": "0.6.11",
+      "price": "free",
+      "genres": [
+        "FPS",
+        "Tactical Shooter"
+      ],
+      "hosting": "pending-developer-confirmation",
+      "officialWebsite": "https://vathertyforge.itch.io/forgefall",
+      "sourcePage": "https://vatherty.github.io/Forgefall-updates/",
+      "sourceCodeUrl": "https://github.com/vatherty/FORGEFALL",
+      "package": {
+        "platform": "windows",
+        "architecture": null,
+        "format": "zip",
+        "downloadUrl": null,
+        "sizePublished": "49 MB (itch.io current Windows ZIP; exact version not confirmed)",
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "MIT (repository; exact build and third-party assets pending review)",
+        "detailsUrl": "https://github.com/vatherty/FORGEFALL",
+        "artwork": "pending review",
+        "branding": "pending permission",
+        "futureFrontvexHosting": "owner requests explicit permission to host original packages"
+      },
+      "outreach": {
+        "status": "draft-prepared-not-confirmed-sent",
+        "contact": "https://discord.gg/yAN8Mrdckd",
+        "contactSource": "https://vathertyforge.itch.io/forgefall",
+        "date": "2026-12-17",
+        "requestedScope": [
+          "free distribution on future commercial platform",
+          "FRONTVEX-hosted original game packages",
+          "promotional media",
+          "public online multiplayer server operated by FRONTVEX",
+          "dedicated/headless server build or documentation",
+          "version-pinned updates and publisher checksums/signatures"
+        ]
+      },
+      "multiplayer": {
+        "documented": "LAN TDM / Domination",
+        "publicDedicatedServer": "not confirmed",
+        "frontvexServer": "requested; pending developer feasibility and permission"
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Playable alpha. README documents v0.6.11; actual package version and immutable download URL not verified. Updater uses SHA-256 but no independent offline signing key per README. Script mods are not fully sandboxed; audit and restrict on managed multiplayer servers; coordinate updater with FRONTVEX approval gates. No publication, hosting or server deployment authorized."
     }
   ]
 }
