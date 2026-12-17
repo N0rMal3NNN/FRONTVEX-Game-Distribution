@@ -321,6 +321,90 @@
         "localScanRequired": true
       },
       "notes": "Owner approved draft intake if no separate email permission required for GPL-covered software. Official download links identified, not binary-tested. Installer and separate base data plus optional aircraft/scenery downloads require security review. Own launcher updates and downloads must comply with FRONTVEX security gates; no paid hosting or game servers planned. No publication approval."
+    },
+    {
+      "id": "lugaru",
+      "name": "Lugaru HD",
+      "developer": "Wolfire Games / OSS Lugaru Team",
+      "description": "Single-player third-person action adventure with martial arts combat and campaigns.",
+      "version": "1.2",
+      "price": "free",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://osslugaru.gitlab.io/",
+      "sourceCodeUrl": "https://github.com/osslugaru/lugaru",
+      "releasePage": "https://github.com/osslugaru/lugaru/releases/tag/1.2",
+      "package": {
+        "platform": "windows",
+        "architecture": "x64",
+        "format": "zip",
+        "downloadUrl": "https://github.com/osslugaru/lugaru/releases/download/1.2/Lugaru-1.2-Windows64.zip",
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL-2.0-or-later",
+        "artwork": "CC-BY-SA-3.0 / CC-BY-SA-4.0 per content license; confirm exact release contents",
+        "detailsUrl": "https://github.com/osslugaru/lugaru/blob/master/CONTENT-LICENSE.txt",
+        "branding": "Verify exact promotional materials and trademark scope; no implied endorsement",
+        "sourceObligations": "Preserve copyright, license and attribution notices; comply with GPL corresponding source and applicable ShareAlike obligations."
+      },
+      "outreach": {
+        "status": "not-required-for-covered-materials",
+        "notes": "Separate permission if promotional materials or other assets exceed license scope."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Owner approved draft intake 2026-12-17. Official Windows ZIP identified during review, not downloaded or tested. No FRONTVEX game server or paid hosting needed. Verify exact artifact provenance, download terms, digest, package licensing, media, extraction and launch before publication."
+    },
+    {
+      "id": "open-surge",
+      "name": "Open Surge — Surge the Rabbit",
+      "developer": "Alexandre Martins / Open Surge Team",
+      "description": "Single-player 2D platformer and adventure game with a level editor.",
+      "version": "0.6.1.3",
+      "releaseDate": "2026-01-28",
+      "price": "free",
+      "genres": [
+        "Platformer",
+        "Adventure"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://opensurge2d.org/",
+      "sourceCodeUrl": "https://github.com/alemart/opensurge",
+      "releasePage": "https://github.com/alemart/opensurge/releases/tag/v0.6.1.3",
+      "package": {
+        "platform": "windows",
+        "architecture": null,
+        "format": "zip",
+        "downloadUrl": null,
+        "sizePublished": "41.4 MB (previous review; verify exact release asset)",
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL-3.0; verify exact release notices",
+        "artwork": "Multiple free licenses including CC BY and CC BY-SA; version-specific copyright_data.csv reviewed, no NC/ND restrictions found in that list; verify binary contents and all exceptions.",
+        "detailsUrl": "https://github.com/alemart/opensurge/blob/v0.6.1.3/src/misc/copyright_data.csv",
+        "branding": "Original unmodified distribution subject to https://wiki.opensurge2d.org/Trademark_Policy ; verify individual promotional assets and avoid implied endorsement.",
+        "sourceObligations": "Preserve notices, attribution and applicable GPL corresponding source / ShareAlike obligations."
+      },
+      "outreach": {
+        "status": "not-required-for-covered-materials",
+        "notes": "Clarification only for rights outside existing licenses and trademark policy."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Owner approved draft intake 2026-12-17. Exact Windows ZIP URL, architecture and digest must be verified; no package download or installation test performed. No FRONTVEX game server or paid hosting planned. Verify official download terms, provenance, release contents, licenses and promotional media before publication."
     }
   ]
 }
