@@ -447,6 +447,44 @@
         "localScanRequired": true
       },
       "notes": "No FRONTVEX game server required. Exact Windows artifact URL, digest, licensing, provenance, media and installation checks pending. Not approved for publication."
+    },
+    {
+      "id": "speed-dreams",
+      "name": "Speed Dreams",
+      "developer": "Speed Dreams Team",
+      "version": "2.4.2",
+      "price": "free",
+      "genres": [
+        "Racing",
+        "Simulation"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://www.speed-dreams.net/",
+      "sourcePage": "https://www.speed-dreams.net/en/downloads",
+      "package": {
+        "platform": "windows",
+        "format": "installer",
+        "downloadUrl": null,
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL-2.0-or-later; exact release review pending",
+        "artwork": "Free Art License / Creative Commons and other applicable terms; complete package and additional car/track rights pending",
+        "branding": "pending clarification"
+      },
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "contact": "contact@speed-dreams.net",
+        "date": "2026-12-17",
+        "evidence": "Owner showed prepared Thunderbird inquiry and requested next email; sending inferred, delivery not independently verified."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "No FRONTVEX game server planned. Exact official package, license scope, download terms, provenance, digest, malware and installation checks pending. Not approved for publication."
     }
   ]
 }
