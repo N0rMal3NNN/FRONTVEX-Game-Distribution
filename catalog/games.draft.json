@@ -485,6 +485,43 @@
         "localScanRequired": true
       },
       "notes": "No FRONTVEX game server planned. Exact official package, license scope, download terms, provenance, digest, malware and installation checks pending. Not approved for publication."
+    },
+    {
+      "id": "stunt-rally-3",
+      "name": "Stunt Rally 3",
+      "developer": "CryHam / Stunt Rally contributors",
+      "version": "3.3",
+      "price": "free",
+      "genres": [
+        "Racing",
+        "Rally"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://cryham.org/stuntrally/",
+      "sourcePage": "https://cryham.org/stuntrally/downloads/",
+      "releasePage": "https://github.com/stuntrally/stuntrally3/releases",
+      "package": {
+        "platform": "windows",
+        "downloadUrl": null,
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "GPL-3.0; exact release review pending",
+        "artwork": "Unresolved rights for engine sounds, some textures and models; require applicable permission or fully licensed package",
+        "branding": "pending clarification"
+      },
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "date": "2026-12-17",
+        "evidence": "Owner acknowledged email draft and requested next email; sending inferred, not independently verified."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "No paid FRONTVEX game server planned. Not approved for publication; verify exact package, all rights, provenance, digest, malware and installation."
     }
   ]
 }
