@@ -405,6 +405,48 @@
         "localScanRequired": true
       },
       "notes": "Owner approved draft intake 2026-12-17. Exact Windows ZIP URL, architecture and digest must be verified; no package download or installation test performed. No FRONTVEX game server or paid hosting planned. Verify official download terms, provenance, release contents, licenses and promotional media before publication."
+    },
+    {
+      "id": "cataclysm-dda",
+      "name": "Cataclysm: Dark Days Ahead",
+      "developer": "Cataclysm: DDA contributors / CleverRaven",
+      "description": "Single-player post-apocalyptic survival RPG.",
+      "version": "0.I-1",
+      "price": "free",
+      "genres": [
+        "Survival",
+        "RPG"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://cataclysmdda.org/",
+      "sourceCodeUrl": "https://github.com/CleverRaven/Cataclysm-DDA",
+      "releasePage": "https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/0.I-1",
+      "package": {
+        "platform": "windows",
+        "architecture": "x64",
+        "format": "zip",
+        "downloadUrl": null,
+        "sha256": null,
+        "launchPathVerified": false
+      },
+      "license": {
+        "code": "CC-BY-SA-3.0; verify exact release and exceptions",
+        "detailsUrl": "https://github.com/CleverRaven/Cataclysm-DDA/blob/master/LICENSE.txt",
+        "artwork": "Exact release assets and soundpack rights pending; CO.AG music redistribution scope requires clarification.",
+        "branding": "Promotional rights pending",
+        "fallback": "If permission is not established, use only an official verified package without disputed soundpack or a clearly licensed alternative; no consent inferred from silence."
+      },
+      "outreach": {
+        "status": "awaiting-developer-response",
+        "date": "2026-12-17",
+        "evidence": "Owner confirmed sending inquiry after preparing it in Thunderbird; delivery and response not independently verified."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "No FRONTVEX game server required. Exact Windows artifact URL, digest, licensing, provenance, media and installation checks pending. Not approved for publication."
     }
   ]
 }
