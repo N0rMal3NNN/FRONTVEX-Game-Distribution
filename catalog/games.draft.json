@@ -262,6 +262,65 @@
         "localScanRequired": true
       },
       "notes": "Publisher prefers torrents for bandwidth savings; clarify automated HTTPS downloads. Official release index lists SHA-256 and minisign signatures; digest and signature not retrieved or independently verified. Original EXE installer, not portable ZIP; validate signature, safe installation flow and launch path before approval."
+    },
+    {
+      "id": "flightgear",
+      "name": "FlightGear",
+      "developer": "FlightGear Project",
+      "description": "Free open-source flight simulator with existing public multiplayer servers and worldwide scenery.",
+      "version": "2024.1.8",
+      "releaseDate": "2026-12-14",
+      "price": "free",
+      "genres": [
+        "Flight Simulator",
+        "Simulation"
+      ],
+      "hosting": "developer-hosted",
+      "officialWebsite": "https://www.flightgear.org/",
+      "sourcePage": "https://www.flightgear.org/download/",
+      "sourceCodeUrl": "https://gitlab.com/flightgear",
+      "releasePage": "https://www.flightgear.org/blog/release-2024-1-8/",
+      "package": {
+        "platform": "windows",
+        "architecture": "x64",
+        "format": "exe-installer",
+        "downloadUrl": "https://download.flightgear.org/release-2024.1/flightgear-2024.1.8-windows-amd64.exe",
+        "sizePublished": "84 MB (installer only)",
+        "sha256": "d87de78cdbc3a3ca870f06422e2988e92c103852722678c9d03f560793b8c02e",
+        "checksumSource": "https://sourceforge.net/projects/flightgear/files/release-2024.1/flightgear-2024.1.8-windows-amd64.exe/download",
+        "checksumVerifiedLocally": false,
+        "launchPathVerified": false,
+        "installerArgumentsVerified": false,
+        "baseData": {
+          "downloadUrl": "https://mirrors.ibiblio.org/flightgear/ftp/release-2024.1/FlightGear-2024.1.8-data.txz",
+          "sha256": null,
+          "required": true,
+          "notes": "Official launcher can download base data separately. Verify exact data version, checksum, scan coverage and setup before publication."
+        }
+      },
+      "license": {
+        "code": "GPL-2.0-or-later; SimGear LGPL-2.0-or-later per project policy",
+        "detailsUrl": "https://www.flightgear.org/about/policy/",
+        "commercialPermission": "https://www.flightgear.org/blog/flightprosim-statement/",
+        "artwork": "Project requires GPL-compatible fgdata and FGAddon contributions; verify exact package and third-party content.",
+        "branding": "Retain original name for identification, no implied endorsement. Verify logo and individual screenshots/cover rights before use.",
+        "sourceObligations": "Preserve notices and GPL rights; if FRONTVEX distributes binaries, ensure corresponding source compliance for exact builds. No restrictions on lawful redistribution."
+      },
+      "multiplayer": {
+        "status": "existing free project servers",
+        "source": "https://www.flightgear.org/about/features/",
+        "frontvexServerRequired": false
+      },
+      "outreach": {
+        "status": "not-required-for-gpl-covered-software",
+        "notes": "Separate permission only if needed for branding, specific assets or download/service use beyond documented rights. Automated download terms still pending."
+      },
+      "security": {
+        "status": "pending",
+        "serverMalwareScan": "not-run",
+        "localScanRequired": true
+      },
+      "notes": "Owner approved draft intake if no separate email permission required for GPL-covered software. Official download links identified, not binary-tested. Installer and separate base data plus optional aircraft/scenery downloads require security review. Own launcher updates and downloads must comply with FRONTVEX security gates; no paid hosting or game servers planned. No publication approval."
     }
   ]
 }
